@@ -1,7 +1,7 @@
 {
   "dataset": {
     "asOfDate": "2026-12-21",
-    "generatedAt": "2026-12-21T15:55:41.480081+08:00",
+    "generatedAt": "2026-12-21T18:58:56.418349+08:00",
     "label": "当日实际抓取快照",
     "qualityLabel": "数据门禁未完整通过",
     "verifiedTradingDay": true,
@@ -40,7 +40,7 @@
       "time": "15:00",
       "label": "收盘归档",
       "available": true,
-      "capturedAt": "2026-12-21T15:55:41.480081+08:00"
+      "capturedAt": "2026-12-21T18:58:56.418349+08:00"
     }
   ],
   "instruments": [
@@ -55,9 +55,9 @@
       "low": 2.843,
       "volume": 629052400,
       "volumeUnit": "份",
-      "sourceTime": "20261221155539",
+      "sourceTime": "20261221161453",
       "secondarySource": "东方财富",
-      "secondaryTime": "2026-12-21 15:55:39",
+      "secondaryTime": "2026-12-21 16:11:39",
       "quality": "B（兜底观察・非首选）",
       "priceQuality": "A（官方元数据＋双源收盘报价一致）",
       "modelQuality": "B（Greeks需复核／利率为假设）",
@@ -76,11 +76,11 @@
         "direction": "bull",
         "isFallback": false,
         "fallbackReason": null,
-        "score": 70.41826158496222,
+        "score": 70.364213820652,
         "cost": 2502.0,
         "mainShare": 79.05675459632295,
         "coverage": 35.78146286472297,
-        "liquidity": 81.75138441318632,
+        "liquidity": 81.57122519881892,
         "roundtrip": 25.0,
         "greeks": {
           "delta_rmb_per_0.01": 124.97722838122667,
@@ -93,22 +93,22 @@
         "sourceGreeks": {
           "available": true,
           "source": "新浪CON_SO收盘Greeks换算",
-          "delta_units": 1.5025,
-          "delta_rmb_per_0.01": 150.25,
-          "gamma_rmb_per_yuan2": 160495.0,
-          "theta_rmb_per_day": -29.794520547945204,
-          "vega_rmb_per_iv_point": 157.25,
+          "delta_units": 1.506,
+          "delta_rmb_per_0.01": 150.6,
+          "gamma_rmb_per_yuan2": 160955.0,
+          "theta_rmb_per_day": -29.684931506849313,
+          "vega_rmb_per_iv_point": 157.1,
           "reference_unit": 10000.0
         },
         "greekReconciliation": {
           "status": "REVIEW",
           "label": "模型/源值差异显著",
-          "max_divergence_pct": 16.82048027871769,
+          "max_divergence_pct": 17.013792575546702,
           "divergence_pct": {
-            "delta_units": 16.82048027871769,
-            "gamma_rmb_per_yuan2": 5.804247896057184,
-            "theta_rmb_per_day": 12.977943665869166,
-            "vega_rmb_per_iv_point": 6.296189951975201
+            "delta_units": 17.013792575546702,
+            "gamma_rmb_per_yuan2": 5.501865528114677,
+            "theta_rmb_per_day": 12.656680882909752,
+            "vega_rmb_per_iv_point": 6.397682176626995
           }
         },
         "legs": [
@@ -126,11 +126,11 @@
             "bidQty": 1,
             "askQty": 1,
             "volume": 13501,
-            "oi": 16052,
+            "oi": 14583,
             "iv": 12.04283947191763,
             "delta": 0.6487079585653013,
             "gamma": 3.389128703066858,
-            "quoteTime": "20261221 15:56:00",
+            "quoteTime": "20261221 16:29:04",
             "moneyness": {
               "label": "轻度实值",
               "distance": 1.512486809708058
@@ -151,11 +151,11 @@
             "bidQty": 6,
             "askQty": 1,
             "volume": 11550,
-            "oi": 25827,
+            "oi": 24082,
             "iv": 11.970519830321244,
             "delta": -0.34817579594181863,
             "gamma": 3.406833328438563,
-            "quoteTime": "20261221 15:56:00",
+            "quoteTime": "20261221 16:29:04",
             "moneyness": {
               "label": "轻度虚值",
               "distance": 1.512486809708058
@@ -278,12 +278,12 @@
         "alternatives": [
           {
             "label": "1×50ETF购1月2800 + 1×50ETF沽1月2800",
-            "score": 70.1601766305832,
+            "score": 70.10612886627298,
             "cost": 919.0
           },
           {
             "label": "2×50ETF购1月2800 + 1×50ETF沽1月2800",
-            "score": 69.21216773135993,
+            "score": 69.15811996704971,
             "cost": 1579.0
           }
         ]
@@ -292,11 +292,11 @@
         "direction": "bear",
         "isFallback": true,
         "fallbackReason": "严格组合为空；采用最近一档实值主腿＋同执行价虚值保险腿（1:1），仅作兜底观察，不进入本时点总首选。",
-        "score": 62.30592851034071,
+        "score": 62.24227692897787,
         "cost": 853.0,
         "mainShare": 56.15474794841735,
         "coverage": 88.21800391453993,
-        "liquidity": 87.4163460522305,
+        "liquidity": 87.20417411435434,
         "roundtrip": 2.0,
         "greeks": {
           "delta_rmb_per_0.01": -6.243973402104967,
@@ -311,8 +311,8 @@
           "source": "新浪CON_SO收盘Greeks换算",
           "delta_units": 0.0486,
           "delta_rmb_per_0.01": 4.86,
-          "gamma_rmb_per_yuan2": 73582.0,
-          "theta_rmb_per_day": -11.704109589041096,
+          "gamma_rmb_per_yuan2": 73864.0,
+          "theta_rmb_per_day": -11.66027397260274,
           "vega_rmb_per_iv_point": 72.08,
           "reference_unit": 10000.0
         },
@@ -322,8 +322,8 @@
           "max_divergence_pct": 228.4768189733532,
           "divergence_pct": {
             "delta_units": 228.4768189733532,
-            "gamma_rmb_per_yuan2": 1.4162241506842028,
-            "theta_rmb_per_day": 2.3106282087053525,
+            "gamma_rmb_per_yuan2": 1.0290345155372713,
+            "theta_rmb_per_day": 1.943374931294472,
             "vega_rmb_per_iv_point": 0.34477073527843527
           }
         },
@@ -342,11 +342,11 @@
             "bidQty": 29,
             "askQty": 8,
             "volume": 19013,
-            "oi": 32253,
+            "oi": 29171,
             "iv": 11.771477947831396,
             "delta": -0.5299588759675905,
             "gamma": 3.7239093664439324,
-            "quoteTime": "20261221 15:56:01",
+            "quoteTime": "20261221 16:29:04",
             "moneyness": {
               "label": "平值附近",
               "distance": 0.24621878297572675
@@ -367,11 +367,11 @@
             "bidQty": 2,
             "askQty": 1,
             "volume": 23291,
-            "oi": 32557,
+            "oi": 29607,
             "iv": 11.72511738497687,
             "delta": 0.4675191419465408,
             "gamma": 3.7384992390117118,
-            "quoteTime": "20261221 15:56:01",
+            "quoteTime": "20261221 16:29:04",
             "moneyness": {
               "label": "平值附近",
               "distance": 0.24621878297572675
@@ -505,9 +505,9 @@
       "low": 4.063,
       "volume": 1134223400,
       "volumeUnit": "份",
-      "sourceTime": "20261221155512",
+      "sourceTime": "20261221161442",
       "secondarySource": "东方财富",
-      "secondaryTime": "2026-12-21 15:55:41",
+      "secondaryTime": "2026-12-21 16:11:41",
       "quality": "B（兜底观察・非首选）",
       "priceQuality": "A（官方元数据＋双源收盘报价一致）",
       "modelQuality": "B（Greeks需复核／利率为假设）",
@@ -527,11 +527,11 @@
         "direction": "bear",
         "isFallback": true,
         "fallbackReason": "严格组合为空；采用最近一档实值主腿＋同执行价虚值保险腿（1:1），仅作兜底观察，不进入本时点总首选。",
-        "score": 64.90935079890197,
+        "score": 64.86083139748078,
         "cost": 1649.0,
         "mainShare": 64.22073984232868,
         "coverage": 72.19199464074661,
-        "liquidity": 86.43513773998626,
+        "liquidity": 86.27340640191562,
         "roundtrip": 16.0,
         "greeks": {
           "delta_rmb_per_0.01": -16.076788322483026,
@@ -544,22 +544,22 @@
         "sourceGreeks": {
           "available": true,
           "source": "新浪CON_SO收盘Greeks换算",
-          "delta_units": -0.0462,
-          "delta_rmb_per_0.01": -4.62,
-          "gamma_rmb_per_yuan2": 36742.0,
-          "theta_rmb_per_day": -22.93972602739726,
-          "vega_rmb_per_iv_point": 103.10000000000001,
+          "delta_units": -0.04740000000000009,
+          "delta_rmb_per_0.01": -4.740000000000009,
+          "gamma_rmb_per_yuan2": 37200.0,
+          "theta_rmb_per_day": -22.643835616438356,
+          "vega_rmb_per_iv_point": 103.08,
           "reference_unit": 10000.0
         },
         "greekReconciliation": {
           "status": "REVIEW",
           "label": "模型/源值差异显著",
-          "max_divergence_pct": 247.98243122257637,
+          "max_divergence_pct": 239.1727494194725,
           "divergence_pct": {
-            "delta_units": 247.98243122257637,
-            "gamma_rmb_per_yuan2": 5.877331712668983,
-            "theta_rmb_per_day": 6.391220995686633,
-            "vega_rmb_per_iv_point": 2.2706086308993747
+            "delta_units": 239.1727494194725,
+            "gamma_rmb_per_yuan2": 4.573788220077521,
+            "theta_rmb_per_day": 5.168020979659308,
+            "vega_rmb_per_iv_point": 2.2516467777039635
           }
         },
         "legs": [
@@ -577,11 +577,11 @@
             "bidQty": 1,
             "askQty": 1,
             "volume": 33426,
-            "oi": 41032,
+            "oi": 37901,
             "iv": 15.515870904004714,
             "delta": -0.5781352569084326,
             "gamma": 1.9387609598114741,
-            "quoteTime": "20261221 15:56:02",
+            "quoteTime": "20261221 16:29:04",
             "moneyness": {
               "label": "轻度实值",
               "distance": 0.8610086100860892
@@ -602,11 +602,11 @@
             "bidQty": 6,
             "askQty": 20,
             "volume": 39345,
-            "oi": 62110,
+            "oi": 57935,
             "iv": 15.410071023983635,
             "delta": 0.4173673736836023,
             "gamma": 1.9513839619754099,
-            "quoteTime": "20261221 15:56:02",
+            "quoteTime": "20261221 16:29:04",
             "moneyness": {
               "label": "轻度虚值",
               "distance": 0.8610086100860892
@@ -740,9 +740,9 @@
       "low": 6.52,
       "volume": 706951800,
       "volumeUnit": "份",
-      "sourceTime": "20261221155527",
+      "sourceTime": "20261221161457",
       "secondarySource": "东方财富",
-      "secondaryTime": "2026-12-21 15:55:27",
+      "secondaryTime": "2026-12-21 16:11:57",
       "quality": "B（兜底观察・非首选）",
       "priceQuality": "A（官方元数据＋双源收盘报价一致）",
       "modelQuality": "B（Greeks需复核／利率为假设）",
@@ -761,11 +761,11 @@
         "direction": "bull",
         "isFallback": true,
         "fallbackReason": "严格组合为空；采用最近一档实值主腿＋同执行价虚值保险腿（1:1），仅作兜底观察，不进入本时点总首选。",
-        "score": 62.956654032580786,
+        "score": 62.91251625337008,
         "cost": 4162.0,
         "mainShare": 58.86592984142239,
         "coverage": 74.61159268779363,
-        "liquidity": 87.80215265281558,
+        "liquidity": 87.6550267221132,
         "roundtrip": 15.999999999999773,
         "greeks": {
           "delta_rmb_per_0.01": 14.448430932135597,
@@ -778,22 +778,22 @@
         "sourceGreeks": {
           "available": true,
           "source": "新浪CON_SO收盘Greeks换算",
-          "delta_units": 0.1942,
-          "delta_rmb_per_0.01": 19.42,
-          "gamma_rmb_per_yuan2": 10978.000000000002,
-          "theta_rmb_per_day": -74.56164383561644,
-          "vega_rmb_per_iv_point": 162.88,
+          "delta_units": 0.19460000000000008,
+          "delta_rmb_per_0.01": 19.460000000000008,
+          "gamma_rmb_per_yuan2": 11017.999999999998,
+          "theta_rmb_per_day": -74.26849315068493,
+          "vega_rmb_per_iv_point": 162.86,
           "reference_unit": 10000.0
         },
         "greekReconciliation": {
           "status": "REVIEW",
           "label": "模型/源值差异显著",
-          "max_divergence_pct": 36.14968553261129,
+          "max_divergence_pct": 35.655404590398184,
           "divergence_pct": {
-            "delta_units": 25.60025266665501,
-            "gamma_rmb_per_yuan2": 36.14968553261129,
-            "theta_rmb_per_day": 28.237859342117417,
-            "vega_rmb_per_iv_point": 0.7096919254325003
+            "delta_units": 25.7531812326023,
+            "gamma_rmb_per_yuan2": 35.655404590398184,
+            "theta_rmb_per_day": 27.954601667246777,
+            "vega_rmb_per_iv_point": 0.7220595653594732
           }
         },
         "legs": [
@@ -811,11 +811,11 @@
             "bidQty": 2,
             "askQty": 12,
             "volume": 55170,
-            "oi": 45617,
+            "oi": 42623,
             "iv": 24.799772626236237,
             "delta": 0.5690956015657195,
             "gamma": 0.74716112602104,
-            "quoteTime": "20261221 15:56:02",
+            "quoteTime": "20261221 16:29:04",
             "moneyness": {
               "label": "轻度实值",
               "distance": 1.6343825665859457
@@ -836,11 +836,11 @@
             "bidQty": 9,
             "askQty": 1,
             "volume": 65654,
-            "oi": 57413,
+            "oi": 53659,
             "iv": 24.788644754384176,
             "delta": -0.4246112922443635,
             "gamma": 0.7474901217559669,
-            "quoteTime": "20261221 15:56:02",
+            "quoteTime": "20261221 16:29:04",
             "moneyness": {
               "label": "轻度虚值",
               "distance": 1.6343825665859457
@@ -966,11 +966,11 @@
         "direction": "bear",
         "isFallback": true,
         "fallbackReason": "严格组合为空；采用最近一档实值主腿＋同执行价虚值保险腿（1:1），仅作兜底观察，不进入本时点总首选。",
-        "score": 66.78869046744985,
+        "score": 66.71378140369026,
         "cost": 4328.0,
         "mainShare": 70.30961182994456,
         "coverage": 61.37664310661083,
-        "liquidity": 86.09273653625631,
+        "liquidity": 85.84303965705766,
         "roundtrip": 14.0,
         "greeks": {
           "delta_rmb_per_0.01": -23.783491921644654,
@@ -983,22 +983,22 @@
         "sourceGreeks": {
           "available": true,
           "source": "新浪CON_SO收盘Greeks换算",
-          "delta_units": -0.08580000000000008,
-          "delta_rmb_per_0.01": -8.580000000000009,
-          "gamma_rmb_per_yuan2": 11248.0,
-          "theta_rmb_per_day": -74.34794520547945,
-          "vega_rmb_per_iv_point": 166.9,
+          "delta_units": -0.0866,
+          "delta_rmb_per_0.01": -8.66,
+          "gamma_rmb_per_yuan2": 11292.0,
+          "theta_rmb_per_day": -74.04109589041096,
+          "vega_rmb_per_iv_point": 166.88,
           "reference_unit": 10000.0
         },
         "greekReconciliation": {
           "status": "REVIEW",
           "label": "模型/源值差异显著",
-          "max_divergence_pct": 177.19687554364373,
+          "max_divergence_pct": 174.63616537695907,
           "divergence_pct": {
-            "delta_units": 177.19687554364373,
-            "gamma_rmb_per_yuan2": 32.38916952224193,
-            "theta_rmb_per_day": 27.31909488349767,
-            "vega_rmb_per_iv_point": 4.582950150722597
+            "delta_units": 174.63616537695907,
+            "gamma_rmb_per_yuan2": 31.873306658357887,
+            "theta_rmb_per_day": 27.017882621775257,
+            "vega_rmb_per_iv_point": 4.571514742063761
           }
         },
         "legs": [
@@ -1016,11 +1016,11 @@
             "bidQty": 10,
             "askQty": 1,
             "volume": 23690,
-            "oi": 18650,
+            "oi": 16044,
             "iv": 24.160483860601705,
             "delta": -0.6157800314274462,
             "gamma": 0.7445566893930896,
-            "quoteTime": "20261221 15:56:02",
+            "quoteTime": "20261221 16:29:04",
             "moneyness": {
               "label": "轻度实值",
               "distance": 2.1489104116222846
@@ -1041,11 +1041,11 @@
             "bidQty": 3,
             "askQty": 1,
             "volume": 51906,
-            "oi": 34218,
+            "oi": 31604,
             "iv": 24.16048386060178,
             "delta": 0.37794511221099963,
             "gamma": 0.7445566893930876,
-            "quoteTime": "20261221 15:56:03",
+            "quoteTime": "20261221 16:29:04",
             "moneyness": {
               "label": "轻度虚值",
               "distance": 2.1489104116222846
@@ -1179,7 +1179,7 @@
       "low": 2.355,
       "volume": 2836482000,
       "volumeUnit": "份",
-      "sourceTime": "20261221155530",
+      "sourceTime": "20261221161457",
       "secondarySource": "东方财富",
       "secondaryTime": "2026-12-21 15:34:57",
       "quality": "C（不推荐）",
@@ -1210,9 +1210,9 @@
       "low": 1.406,
       "volume": 4723767600,
       "volumeUnit": "份",
-      "sourceTime": "20261221155531",
+      "sourceTime": "20261221161450",
       "secondarySource": "东方财富",
-      "secondaryTime": "2026-12-21 15:55:20",
+      "secondaryTime": "2026-12-21 16:11:50",
       "quality": "C（不推荐）",
       "priceQuality": "C（价格门禁未完整通过）",
       "modelQuality": "B（Greeks需复核／利率为假设）",
