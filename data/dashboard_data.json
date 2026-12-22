@@ -1,7 +1,7 @@
 {
   "dataset": {
     "asOfDate": "2026-12-22",
-    "generatedAt": "2026-12-22T15:58:49.924801+08:00",
+    "generatedAt": "2026-12-22T18:36:42.923460+08:00",
     "label": "当日实际抓取快照",
     "qualityLabel": "数据门禁未完整通过",
     "verifiedTradingDay": true,
@@ -40,7 +40,7 @@
       "time": "15:00",
       "label": "收盘归档",
       "available": true,
-      "capturedAt": "2026-12-22T15:58:49.924801+08:00"
+      "capturedAt": "2026-12-22T18:36:42.923460+08:00"
     }
   ],
   "instruments": [
@@ -55,9 +55,9 @@
       "low": 2.827,
       "volume": 2054178200,
       "volumeUnit": "份",
-      "sourceTime": "20261222155824",
+      "sourceTime": "20261222161454",
       "secondarySource": "东方财富",
-      "secondaryTime": "2026-12-22 15:58:50",
+      "secondaryTime": "2026-12-22 16:11:50",
       "quality": "B（价格已核验・模型观察）",
       "priceQuality": "A（官方元数据＋双源收盘报价一致）",
       "modelQuality": "B（Greeks需复核／利率为假设）",
@@ -76,11 +76,11 @@
         "direction": "bull",
         "isFallback": false,
         "fallbackReason": null,
-        "score": 69.74259786350851,
+        "score": 69.71489310511785,
         "cost": 710.0,
         "mainShare": 82.67605633802818,
         "coverage": 32.5536773010379,
-        "liquidity": 79.53498673524606,
+        "liquidity": 79.44263754061056,
         "roundtrip": 6.999999999999986,
         "greeks": {
           "delta_rmb_per_0.01": 42.31842755885869,
@@ -126,11 +126,11 @@
             "bidQty": 16,
             "askQty": 3,
             "volume": 17564,
-            "oi": 22463,
+            "oi": 21072,
             "iv": 11.523754136033313,
             "delta": 0.627438618821985,
             "gamma": 3.659148850287437,
-            "quoteTime": "20261222 15:59:12",
+            "quoteTime": "20261222 16:29:06",
             "moneyness": {
               "label": "轻度实值",
               "distance": 1.4084507042253502
@@ -151,11 +151,11 @@
             "bidQty": 1,
             "askQty": 1,
             "volume": 25746,
-            "oi": 54422,
+            "oi": 53284,
             "iv": 11.61005167468695,
             "delta": -0.20425434323339825,
             "gamma": 2.7334621533201924,
-            "quoteTime": "20261222 15:59:12",
+            "quoteTime": "20261222 16:29:06",
             "moneyness": {
               "label": "轻度虚值",
               "distance": 3.169014084507038
@@ -281,11 +281,11 @@
         "direction": "bear",
         "isFallback": false,
         "fallbackReason": null,
-        "score": 73.76181616035348,
+        "score": 73.70736809403715,
         "cost": 663.0,
         "mainShare": 75.41478129713424,
         "coverage": 46.77708909105424,
-        "liquidity": 88.40793680124699,
+        "liquidity": 88.22644324685922,
         "roundtrip": 4.0,
         "greeks": {
           "delta_rmb_per_0.01": -29.898211559400995,
@@ -331,11 +331,11 @@
             "bidQty": 820,
             "askQty": 42,
             "volume": 25801,
-            "oi": 39347,
+            "oi": 35817,
             "iv": 11.306746622836968,
             "delta": -0.5617545348196217,
             "gamma": 3.8894667582602316,
-            "quoteTime": "20261222 15:59:13",
+            "quoteTime": "20261222 16:29:06",
             "moneyness": {
               "label": "平值附近",
               "distance": 0.35211267605634866
@@ -356,11 +356,11 @@
             "bidQty": 1,
             "askQty": 1,
             "volume": 22589,
-            "oi": 45073,
+            "oi": 41893,
             "iv": 11.632765745226504,
             "delta": 0.26277241922561173,
             "gamma": 3.1372584934555277,
-            "quoteTime": "20261222 15:59:13",
+            "quoteTime": "20261222 16:29:06",
             "moneyness": {
               "label": "轻度虚值",
               "distance": 2.1126760563380254
@@ -483,7 +483,7 @@
         "alternatives": [
           {
             "label": "3×50ETF沽1月2850 + 2×50ETF购1月2900",
-            "score": 72.0194690340482,
+            "score": 71.96502096773186,
             "cost": 1827.0
           }
         ]
@@ -500,9 +500,9 @@
       "low": 4.027,
       "volume": 4840924500,
       "volumeUnit": "份",
-      "sourceTime": "20261222155849",
+      "sourceTime": "20261222161449",
       "secondarySource": "东方财富",
-      "secondaryTime": "2026-12-22 15:58:49",
+      "secondaryTime": "2026-12-22 16:11:49",
       "quality": "B（价格已核验・模型观察）",
       "priceQuality": "A（官方元数据＋双源收盘报价一致）",
       "modelQuality": "B（Greeks需复核／利率为假设）",
@@ -521,11 +521,11 @@
         "direction": "bull",
         "isFallback": false,
         "fallbackReason": null,
-        "score": 69.19695261180608,
+        "score": 69.15441337800983,
         "cost": 1202.0,
         "mainShare": 71.8801996672213,
         "coverage": 48.898637584293894,
-        "liquidity": 82.73829517590283,
+        "liquidity": 82.5964977299153,
         "roundtrip": 13.99999999999983,
         "greeks": {
           "delta_rmb_per_0.01": 27.80567446393133,
@@ -571,11 +571,11 @@
             "bidQty": 5,
             "askQty": 21,
             "volume": 25652,
-            "oi": 29393,
+            "oi": 27679,
             "iv": 15.28125708063488,
             "delta": 0.5441278500117875,
             "gamma": 2.0381313527157614,
-            "quoteTime": "20261222 15:59:14",
+            "quoteTime": "20261222 16:29:06",
             "moneyness": {
               "label": "轻度实值",
               "distance": 0.7936507936507908
@@ -596,11 +596,11 @@
             "bidQty": 4,
             "askQty": 1,
             "volume": 22406,
-            "oi": 35909,
+            "oi": 33464,
             "iv": 15.916400339613773,
             "delta": -0.26607110537247425,
             "gamma": 1.6247755935739754,
-            "quoteTime": "20261222 15:59:14",
+            "quoteTime": "20261222 16:29:06",
             "moneyness": {
               "label": "轻度虚值",
               "distance": 3.2738095238095233
@@ -723,7 +723,7 @@
         "alternatives": [
           {
             "label": "3×300ETF购1月4000 + 2×300ETF沽1月3900",
-            "score": 68.60982482878941,
+            "score": 68.56728559499317,
             "cost": 3270.0
           }
         ]
@@ -732,11 +732,11 @@
         "direction": "bear",
         "isFallback": false,
         "fallbackReason": null,
-        "score": 70.2106263751223,
+        "score": 70.18404984964357,
         "cost": 1695.0,
         "mainShare": 74.80825958702066,
         "coverage": 52.56949427942548,
-        "liquidity": 84.6669225909934,
+        "liquidity": 84.57833417273099,
         "roundtrip": 25.0,
         "greeks": {
           "delta_rmb_per_0.01": -30.873828882675976,
@@ -782,11 +782,11 @@
             "bidQty": 1,
             "askQty": 1,
             "volume": 25594,
-            "oi": 45488,
+            "oi": 43610,
             "iv": 15.326404551120287,
             "delta": -0.6509276764739079,
             "gamma": 1.8918285225504547,
-            "quoteTime": "20261222 15:59:15",
+            "quoteTime": "20261222 16:29:06",
             "moneyness": {
               "label": "轻度实值",
               "distance": 1.6865079365079305
@@ -807,11 +807,11 @@
             "bidQty": 1,
             "askQty": 2,
             "volume": 44444,
-            "oi": 72523,
+            "oi": 69719,
             "iv": 15.11606108633159,
             "delta": 0.3421893876471482,
             "gamma": 1.9134320423525126,
-            "quoteTime": "20261222 15:59:15",
+            "quoteTime": "20261222 16:29:06",
             "moneyness": {
               "label": "轻度虚值",
               "distance": 1.6865079365079305
@@ -934,7 +934,7 @@
         "alternatives": [
           {
             "label": "3×300ETF沽1月4100 + 2×300ETF购1月4100",
-            "score": 69.44173041156131,
+            "score": 69.4151538860826,
             "cost": 4662.0
           }
         ]
@@ -951,9 +951,9 @@
       "low": 6.514,
       "volume": 716491500,
       "volumeUnit": "份",
-      "sourceTime": "20261222155843",
+      "sourceTime": "20261222161443",
       "secondarySource": "东方财富",
-      "secondaryTime": "2026-12-22 15:58:35",
+      "secondaryTime": "2026-12-22 16:11:35",
       "quality": "C（不推荐）",
       "priceQuality": "C（价格门禁未完整通过）",
       "modelQuality": "B（Greeks需复核／利率为假设）",
@@ -982,7 +982,7 @@
       "low": 2.3,
       "volume": 4096992400,
       "volumeUnit": "份",
-      "sourceTime": "20261222155842",
+      "sourceTime": "20261222161442",
       "secondarySource": "东方财富",
       "secondaryTime": "2026-12-22 15:34:42",
       "quality": "C（不推荐）",
@@ -1013,9 +1013,9 @@
       "low": 1.351,
       "volume": 6861647600,
       "volumeUnit": "份",
-      "sourceTime": "20261222155832",
+      "sourceTime": "20261222161454",
       "secondarySource": "东方财富",
-      "secondaryTime": "2026-12-22 15:58:24",
+      "secondaryTime": "2026-12-22 16:11:54",
       "quality": "C（不推荐）",
       "priceQuality": "C（价格门禁未完整通过）",
       "modelQuality": "B（Greeks需复核／利率为假设）",
